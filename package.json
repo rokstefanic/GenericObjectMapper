@@ -1,0 +1,32 @@
+{
+  "name": "generic-object-mapper",
+  "version": "1.0.0",
+  "description": "A small reusable utility for reshaping large, nested JavaScript objects into smaller, cleaner objects based on a declarative mapping schema.",
+  "main": "src/index.js",
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "example": "node example/example.js",
+    "build": "node scripts/build.js",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "keywords": [
+    "mapper",
+    "object",
+    "transform",
+    "transformer",
+    "schema",
+    "json",
+    "reshape",
+    "normalize"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "dist": "^0.1.2"
+  }
+}
